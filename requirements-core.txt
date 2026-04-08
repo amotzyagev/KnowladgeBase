@@ -1,0 +1,7 @@
+# Core packages for the wiki vault.
+# Install with: pip install -r requirements-core.txt
+# For exact reproducibility use requirements.txt instead.
+
+marker-pdf[full]
+markitdown
+anthropic

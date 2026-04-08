@@ -1,0 +1,35 @@
+# Python venv
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian session state
+.obsidian/workspace.json
+.obsidian/cache/
+
+# Wiki content
+wiki/**/*.md
+
+# Raw sources and conversions
+raw/pdfs/*
+raw/pptx/*
+raw/docx/*
+raw/xlsx/*
+raw/md/*
+raw/web/*
+raw/assets/*
+
+# Keep .gitkeep placeholders
+!**/.gitkeep
+
+# Inbox contents
+inbox/*
+!inbox/.gitkeep
+
+# Generated files
+index.md
+log.md
+Welcome.md
